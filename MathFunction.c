@@ -1,0 +1,10 @@
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    float x = 45;
+    
+    x = sqrt(x);
+    x = pow(x, 4);
+    x = round(x);
+}
